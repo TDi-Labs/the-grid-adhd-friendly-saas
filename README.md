@@ -1,99 +1,211 @@
+![Desktop: 9 big squares, 3 across, one word each](images/grid-desktop.png)
+
 # THE GRID — ADHD Friendly SaaS
 
-> **A website you can read in 3 seconds.** The Grid is the design system behind [tdilabs.net](https://tdilabs.net/) — a 3×3 **grid** of squares, **big text**, the **logo as a landmark**, and a **different colour for every idea**, one action per square, no scrolling on desktop. Built by [T.D.I Labs](https://github.com/TDI-labs) (Sydney, Australia) for the 1-in-40 adults whose brains work like ours.
-
-**This repo is a showcase, not a codebase.** One README. No source. Look at the live site, take the rules, build your own.
-
-![THE GRID — tdilabs.net on desktop: a 3×3 grid of big colour-coded squares](images/grid-desktop.png)
-
-<p align="center"><img src="images/grid-phone-frame.png" width="220" alt="The same grid on a phone, 2 squares per row — the installed app"> <img src="images/grid-tablet.png" width="420" alt="The same grid on a tablet, 3×3"></p>
-
-**TL;DR — 30 seconds.** 1 in 40 adults has ADHD. Busy sites lose them in 3 seconds. We built tdilabs.net as **a grid**: 9 squares, one word each, 92 px type, a colour per idea, no scroll — and it **installs as an app from the URL, no APK**. This README shows how, with the evidence, so your business can do the same. Free to copy.
+**One grid. Every app. One tap.**
 
 ---
 
-## Why this matters (the numbers)
+## The 30-second version
 
-| Fact | Source |
+- **The grid is the navigation.** Every app, tool, website and page is a square.
+- **You never search.** You never open a menu. You look, you tap.
+- **Big words. Big icons. Different colour for every idea.**
+- **The website is the app.** Open the link → *Add to Home Screen* → done. **No APK. No app store.**
+- **Built for ADHD brains. Works for every brain.**
+
+This is how [tdilabs.net](https://tdilabs.net/) works. This README shows you how to do it too. **Free to copy.**
+
+<p align="center">
+<img src="images/grid-phone-frame.png" width="230" alt="Phone: 2 squares per row">
+<img src="images/grid-tablet.png" width="430" alt="Tablet: 3 by 3">
+</p>
+
+*Same grid. Same colours. Same order. Laptop, tablet, phone. Every screenshot here is the real site.*
+
+---
+
+## Why: how ADHD and autistic people see a busy website
+
+**1 in 40 adults has ADHD.**
+([World Federation of ADHD, 2021](https://www.sciencedirect.com/science/article/pii/S014976342100049X))
+
+**It costs the world hundreds of billions of dollars a year.** ([WFADHD, 2026 update](https://www.sciencedirect.com/science/article/pii/S0149763426005415))
+
+Now here is what a "normal" website looks like to them:
+
+- A banner. Three paragraphs. A carousel.
+- A menu with nine things. Each thing has a sub-menu.
+- Small grey words. Five fonts. Ads moving on the side.
+
+**That is a wall.**
+
+The ADHD brain looks for *the one thing I came for*. It cannot find it in a wall. It leaves.
+
+The autistic brain needs **predictability**.
+Same place. Same shape. Every time.
+
+Autistic users react strongly against *unstructured navigation* — menus that change, layouts that move.
+([Mensch und Computer 2026](https://dl.acm.org/doi/full/10.1145/3820253.3831390))
+
+Sensory overload is real too: **37–69 % of autistic people** have sensory sensitivities. Busy pages hurt.
+
+**The grid fixes all three at once.** There is nothing to search. Nothing moves. Nothing to read first.
+
+---
+
+## What: 7 rules
+
+Every rule is on the live site. The numbers are measured, not guessed.
+
+### Rule 1 — The grid is the navigation
+
+- **Every square is a destination.** An app. A tool. A website. A page.
+- **9 squares, 3 × 3**, on laptop and tablet. **2 per row** on phone.
+- **Zero scrolling** on desktop. Everything is on one screen.
+- **You learn it once.** Next visit, your hand already knows where to go.
+
+> **Same idea as the visual-schedule and choice-board apps** therapists use for ADHD and autism.
+> One big picture per choice. One tap.
+> We did it for a whole website.
+
+### Rule 2 — Big words
+
+- The word **is** the button.
+- **92 px** on desktop. Shrinks cleanly to 75 px (tablet) and 56 px (phone). Never below 40 px.
+- **One word per square.** *BUILD. Insights. LEARN. Council.*
+- Not "Click here to explore our solutions". Just **BUILD**.
+
+### Rule 3 — One square, one job
+
+- One idea per square.
+- No menus inside squares.
+- No dropdowns. No "more".
+- **Tap = go.**
+
+### Rule 4 — A different colour for every idea
+
+- **5 colours.** Purple = AI. Green = learn and gaming. Gold = partners. Red = OS. Cyan = the lines.
+- **Same colour = same idea on every page.**
+- You find things by colour before you read a word.
+
+### Rule 5 — The logo is the landmark
+
+- The logo sits in the **centre square**.
+- On every page, the centre square goes **home**.
+- Lost? Tap the logo. You are back. Always the same place.
+
+### Rule 6 — Same shape, every square
+
+- **Small kicker → big word → short tagline.**
+- Top to bottom. Every time.
+- Thin **1 px** lines. Dark card. One glow = "you can press this".
+- Nothing else moves.
+
+### Rule 7 — The website is the app
+
+- Open the URL.
+- Tap **Add to Home Screen**.
+- It runs full-screen, with its own icon. Like an app.
+- **No APK. No store. No download. No update.**
+
+> **Live on tdilabs.net today.**
+> The Android APK with extra ADHD tools is coming soon. The website already *is* the app.
+
+**Why no APK first:**
+> An ADHD user's path should be *one tap on a link*.
+> Not *store → search → install → update → sign in*.
+
+---
+
+## Before → After
+
+| A normal website | THE GRID |
 |---|---|
-| ADHD affects **5.9 % of children/adolescents and 2.5 % of adults** — 208 evidence-based conclusions | [World Federation of ADHD International Consensus Statement, *Neurosci Biobehav Rev* 2021](https://www.sciencedirect.com/science/article/pii/S014976342100049X) |
-| ADHD **costs society hundreds of billions of dollars every year**, worldwide | [WFADHD International Consensus Statement: 2026 Update](https://www.sciencedirect.com/science/article/pii/S0149763426005415) |
-| **WCAG 2.2** added cognitive criteria: *consistent help (3.2.6)* and *redundant entry (3.3.7)* — cognitive load is now a formal accessibility requirement | [W3C WCAG 2.2](https://www.w3.org/TR/WCAG22/) |
-| Australian sites: focus order, touch targets and consistency are expected, not optional | [WCAG compliance guide for Australian websites, 2026](https://www.whitepeakdigital.com/blog/wcag-compliance-guide/) |
-
-**1 in 40 adults** is your customer, your client, your staff. A busy interface loses them in the first three seconds. A grid does not.
-
----
-
-## What The Grid is — 7 rules, all visible on tdilabs.net
-
-Measured live on the site (desktop 1889 px / tablet 790 px / phone 402 px). *Every screenshot on this page is the real site.*
-
-| # | Rule | How it looks on tdilabs.net |
-|---|---|---|
-| **1** | **The Grid.** Everything lives in squares. Nothing floats. | **9 squares, exactly 3 columns × 3 rows** on desktop and tablet. 2 per row on phone. Zero scroll on desktop. |
-| **2** | **Big words.** The word *is* the button. | Title words at **92 px** desktop (scaled cleanly to 75 → 56 px on tablet/phone, never below 40 px). |
-| **3** | **One square = one job.** One idea, one tap. | Every square has a single headline word — *BUILD*, *Insights*, *LEARN*, *Council*. No menus inside squares. |
-| **4** | **Colour = meaning.** A colour per idea, repeated everywhere. | **5 distinct accent hues** on the home grid: purple (AI), green (learn/gaming), gold (partners), red (OS), cyan (lines). Same colour = same idea on every page. |
-| **5** | **Logos and words as landmarks.** One logo square anchors the grid; words do the rest. | The T.D.I Labs logo sits in the centre square — a fixed landmark you learn in one visit. |
-| **5b** | **Kicker → word → tagline.** Same shape every time. | Every square reads top-to-bottom in the same order. Learn it once, read all nine. |
-| **6** | **Quiet lines.** Thin 1 px cyan grid lines, dark card, one glow. | No borders-in-borders, no badges fighting badges. The glow marks *what you can press*. |
-| **7** | **The website is the app.** Open the URL → *Add to Home Screen* → it runs full-screen like an app. **No APK, no app store, no download.** | Live on tdilabs.net: an installable web app (manifest + app icons + standalone display). An Android APK with extra ADHD tools is **coming soon** — the website already *is* the app. |
-
-> **Why no APK first:** an ADHD user's path to your product should be *one tap on a link*, not *store → search → install → update → sign in*. The website installs itself. The APK comes later with more ADHD features — not as the entry gate.
+| Banner, paragraphs, carousel | One 3 × 3 grid |
+| 14 px text | 92 px words |
+| 9-item menu with sub-menus | 9 squares, each one tap |
+| Colours that mean nothing | 5 colours, one meaning each |
+| Scroll to find it | One screen, no scroll |
+| "Download our app" | Tap a link. It's installed. |
 
 ---
 
-## Before → After (what a business changes)
+## How to build your own grid
 
-| Old site | The Grid |
-|---|---|
-| Hero banner, 3 paragraphs, a carousel | One 3×3 grid |
-| 14 px body text | 92 px title words, 15 px minimum for anything secondary |
-| 6 colours that mean nothing | 5 colours, each pinned to one idea |
-| Menu with 9 items and sub-menus | 9 squares, each is a menu of one |
-| Scroll to find | Fits on one screen (desktop/tablet) |
-| Download our app (store, login, update) | Tap "Add to Home Screen". Done. |
-
----
-
-## How to steal this (no code required)
-
-1. **Draw a 3×3 grid.** Put your nine most important actions in it. If you have ten, you have eight.
-2. **Write one word per square.** Then a 3–5 word tagline. Then stop.
-3. **Pick 5 colours.** One per idea. Reuse them on every page.
-4. **Make the word the button.** Big, gradient, glowing. The whole square is tappable.
+1. **Draw a 3 × 3 grid.** Put your nine most important destinations in it. If you have ten, you have eight.
+2. **One word per square.** Then a 3–5 word tagline. Then stop.
+3. **Pick 5 colours.** One colour per idea. Same colour on every page.
+4. **Make the word the button.** Big. Glowing. The whole square is tappable.
 5. **Same shape every square.** Kicker (17 px) → word (92 px) → tagline (15 px).
-6. **Dark card, thin lines, one glow.** Remove everything that doesn't glow.
-7. **Ship it as an installable web app.** Manifest, icon, service worker. No store.
+6. **Dark card, thin lines, one glow.** Delete everything that doesn't glow.
+7. **Put your logo in the centre.** Centre always goes home.
+8. **Ship it as an installable web app.** Manifest, icon, done. No store.
 
 That is the whole system. It is short on purpose.
 
 ---
 
-## Why Australian (and every) business should care
+## Why Australian businesses should care (and everyone else)
 
-- **Reach:** 2.5 % of adults = ~500 k Australians who bounce off busy sites in seconds. That is a market, not a niche.
-- **Compliance is heading your way:** WCAG 2.2's cognitive criteria are already the benchmark in Australian accessibility guidance.
-- **It is cheaper:** nine squares and five colours is less design, less code, less maintenance than a traditional site.
-- **Everyone wins:** a site that works for ADHD brains is faster for *every* brain. Big targets help thumbs; one job per screen helps someone on a train; no scroll helps someone in a hurry.
+- **2.5 % of adults** in Australia — about **500,000 people** — have ADHD. That is a market, not a niche.
+- **WCAG 2.2** now has rules for cognitive access: *consistent help* and *no re-typing*. ([W3C](https://www.w3.org/TR/WCAG22/))
+- **Australian accessibility guidance expects it** — focus order, touch targets, consistency. ([2026 guide](https://www.whitepeakdigital.com/blog/wcag-compliance-guide/))
+- **It is cheaper.** Nine squares and five colours cost less to build and maintain than a traditional site.
+- **Everyone wins.**
+> Big targets help thumbs.
+> One job per screen helps someone on a train.
+> No scroll helps everyone in a hurry.
 
----
-
-## The showcase — see it live
-
-**This repo exists to show the website off.** Open it, install it, count the seconds to your first tap.
-
-**[tdilabs.net](https://tdilabs.net/)** — open it on a laptop, a tablet and a phone. Same nine ideas, same colours, same order, reshaped 3×3 → 2×4. That is The Grid.
-
-More from T.D.I Labs: [github.com/TDI-labs](https://github.com/TDI-labs)
+**5–10 % of your active users** think this way. ([OCXLY Neuro Labs](https://ocxly.com/adhd-ui-patterns.html)) A grid does not lose them.
 
 ---
 
-## License & credit
+## The reading rules in this README (we follow them too)
 
-- **The design rules are free to use** — copy them, ship them, no permission needed.
-- **No code in this repo.** The implementation is T.D.I Labs' own.
-- Text © 2026 Robert Shields Jr. McDougall / T.D.I Labs, Sydney. Built with AI assistance (Echo, T.D.I Labs' in-house agent).
+These come from the W3C's cognitive-accessibility group ([COGA](https://w3c.github.io/coga/techniques/index.html)). We wrote every line to them.
 
-*Made for every kid who got told "just focus".*
+- **Simple, clear words.**
+- **Short sentences. One idea each.**
+- **Never skip a step.**
+- **Space between lines.**
+- **Same layout on every section.**
+
+If a sentence here made you stop and re-read it, that is a bug. Tell us.
+
+---
+
+## 7 things we could still do (honest list)
+
+The site is good. It is not perfect. Here is what would make it better:
+
+- **1. Dark / light / high-contrast switch.** One square, three settings. Sensory needs differ.
+- **2. Bigger / smaller text toggle.** One tap, no settings page.
+- **3. A "take me back" square on every page.** Same place, same icon, always.
+- **4. Reduce-motion switch.** Stops every glow and animation for people who need still.
+- **5. Sound on tap** (with a mute square). Some ADHD brains need feedback to know "that worked".
+- **6. Icons for every square, not just words.** Picture + word helps non-verbal users and pre-readers.
+- **7. Offline mode.** The grid loads with no internet (the APK adds ADHD tools on top of this).
+
+Number 7 is the big one. The rest are a week of work.
+
+---
+
+## See it live
+
+**[tdilabs.net](https://tdilabs.net/)** — open it on a laptop, a tablet, and a phone. Same nine ideas. Same colours. Same order.
+
+Then tap **Add to Home Screen**. Now it is an app.
+
+More from T.D.I Labs: [github.com/TDI-Labs](https://github.com/TDI-Labs)
+
+---
+
+## License
+
+- **The 7 rules are free.** Copy them. Ship them. No permission needed.
+- **No code in this repo.** The implementation is ours.
+- Text © 2026 Robert Shields Jr. McDougall / T.D.I Labs, Sydney.
+- Built with AI assistance (Echo, our in-house agent).
+
+*For every kid who got told "just focus".*
