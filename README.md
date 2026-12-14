@@ -4,6 +4,12 @@
 
 **This repo is a showcase, not a codebase.** One README. No source. Look at the live site, take the rules, build your own.
 
+![THE GRID — tdilabs.net on desktop: a 3×3 grid of big colour-coded squares](images/grid-desktop.png)
+
+<p align="center"><img src="images/grid-phone-frame.png" width="220" alt="The same grid on a phone, 2 squares per row — the installed app"> <img src="images/grid-tablet.png" width="420" alt="The same grid on a tablet, 3×3"></p>
+
+**TL;DR — 30 seconds.** 1 in 40 adults has ADHD. Busy sites lose them in 3 seconds. We built tdilabs.net as **a grid**: 9 squares, one word each, 92 px type, a colour per idea, no scroll — and it **installs as an app from the URL, no APK**. This README shows how, with the evidence, so your business can do the same. Free to copy.
+
 ---
 
 ## Why this matters (the numbers)
@@ -21,7 +27,7 @@
 
 ## What The Grid is — 7 rules, all visible on tdilabs.net
 
-Measured live on the site (desktop 1889 px / tablet 790 px / phone 402 px):
+Measured live on the site (desktop 1889 px / tablet 790 px / phone 402 px). *Every screenshot on this page is the real site.*
 
 | # | Rule | How it looks on tdilabs.net |
 |---|---|---|
