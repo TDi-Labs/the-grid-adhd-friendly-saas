@@ -191,6 +191,20 @@ Number 7 is the big one. The rest are a week of work.
 
 ---
 
+## This README has a square of its own
+
+On [tdilabs.net/build](https://tdilabs.net/build), the third square is **ADHD Friendly SaaS**.
+
+It links here. **Each letter of ADHD is a different colour** — the same idea as Rule 4.
+
+<p align="center">
+<img src="images/grid-square-adhd.png" width="520" alt="The ADHD Friendly SaaS square: A purple, D green, H gold, D red">
+</p>
+
+Tap it. You come back to this page. **The showcase is inside the thing it shows.**
+
+---
+
 ## See it live
 
 **[tdilabs.net](https://tdilabs.net/)** — open it on a laptop, a tablet, and a phone. Same nine ideas. Same colours. Same order.
