@@ -1,6 +1,6 @@
 # THE GRID — ADHD Friendly SaaS
 
-> **A website you can read in 3 seconds.** The Grid is the design system behind [tdilabs.net](https://tdilabs.net/) — a 3×3 grid of big, colour-coded squares, giant words, one action per square, no scrolling on desktop. Built by [T.D.I Labs](https://github.com/TDI-labs) (Sydney, Australia) for the 1-in-40 adults whose brains work like ours.
+> **A website you can read in 3 seconds.** The Grid is the design system behind [tdilabs.net](https://tdilabs.net/) — a 3×3 **grid** of squares, **big text**, the **logo as a landmark**, and a **different colour for every idea**, one action per square, no scrolling on desktop. Built by [T.D.I Labs](https://github.com/TDI-labs) (Sydney, Australia) for the 1-in-40 adults whose brains work like ours.
 
 **This repo is a showcase, not a codebase.** One README. No source. Look at the live site, take the rules, build your own.
 
@@ -29,11 +29,12 @@ Measured live on the site (desktop 1889 px / tablet 790 px / phone 402 px):
 | **2** | **Big words.** The word *is* the button. | Title words at **92 px** desktop (scaled cleanly to 75 → 56 px on tablet/phone, never below 40 px). |
 | **3** | **One square = one job.** One idea, one tap. | Every square has a single headline word — *BUILD*, *Insights*, *LEARN*, *Council*. No menus inside squares. |
 | **4** | **Colour = meaning.** A colour per idea, repeated everywhere. | **5 distinct accent hues** on the home grid: purple (AI), green (learn/gaming), gold (partners), red (OS), cyan (lines). Same colour = same idea on every page. |
-| **5** | **Kicker → word → tagline.** Same shape every time. | Every square reads top-to-bottom in the same order. Learn it once, read all nine. |
+| **5** | **Logos and words as landmarks.** One logo square anchors the grid; words do the rest. | The T.D.I Labs logo sits in the centre square — a fixed landmark you learn in one visit. |
+| **5b** | **Kicker → word → tagline.** Same shape every time. | Every square reads top-to-bottom in the same order. Learn it once, read all nine. |
 | **6** | **Quiet lines.** Thin 1 px cyan grid lines, dark card, one glow. | No borders-in-borders, no badges fighting badges. The glow marks *what you can press*. |
-| **7** | **The website is the app.** Open the URL, it installs to the home screen — **no APK, no app store, no download**. | The T.D.I Labs site is built as an installable web app (PWA). An Android APK with extra ADHD tools ships later — the website already works as the app. |
+| **7** | **The website is the app.** Open the URL → *Add to Home Screen* → it runs full-screen like an app. **No APK, no app store, no download.** | Live on tdilabs.net: an installable web app (manifest + app icons + standalone display). An Android APK with extra ADHD tools is **coming soon** — the website already *is* the app. |
 
-> **Rule 7, honestly:** tdilabs.net is built to the installable-web-app model (manifest + service worker + icon). At the time of writing the homepage does not yet ship the manifest — the APK is "coming soon", the PWA is "shipping next". The point of the rule stands: *for ADHD users, the shortest path to an app is a URL, not a store.*
+> **Why no APK first:** an ADHD user's path to your product should be *one tap on a link*, not *store → search → install → update → sign in*. The website installs itself. The APK comes later with more ADHD features — not as the entry gate.
 
 ---
 
@@ -73,7 +74,9 @@ That is the whole system. It is short on purpose.
 
 ---
 
-## Live example
+## The showcase — see it live
+
+**This repo exists to show the website off.** Open it, install it, count the seconds to your first tap.
 
 **[tdilabs.net](https://tdilabs.net/)** — open it on a laptop, a tablet and a phone. Same nine ideas, same colours, same order, reshaped 3×3 → 2×4. That is The Grid.
 
