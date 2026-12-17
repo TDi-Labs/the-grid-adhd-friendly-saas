@@ -1,8 +1,8 @@
 ![Desktop: 9 big squares, 3 across, one word each](images/grid-desktop.png)
 
-# THE GRID — ADHD Friendly SaaS (Software as a Service)
-
-**One grid. Every app. One tap.**
+# THE GRID — ADHD Friendly SaaS
+(Software as a Service)
+**One Website. ADHD Grid-App. One tap.**
 
 ---
 
