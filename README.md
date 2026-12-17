@@ -12,7 +12,7 @@
 - **You never search.** You never open a menu. You look, you tap.
 - **Big words. Big icons. Different colour for every idea.**
 - **The website is the cloud software build using Cloudflare's awesome Cloud software features**
-** Open the link → *Add to Home Screen* → done. **No APK. No app store.**
+- **Open the link → *Add to Home Screen* → done. **No APK. No app store.**
 - **Built for ADHD brains. Works for every brain.**
 
 This is how [tdilabs.net](https://tdilabs.net/) works. This README shows you how to do it too. **Free to copy.**
