@@ -11,7 +11,7 @@
 - **The grid is the navigation.** Every app, tool, cloudflare website and every page is a square.
 - **You never search.** You never open a menu. You look, you tap.
 - **Big words. Big icons. Different colour for every idea.**
-- **The website is the cloud software build using Cloudflares awesome D1 Database system, R2 Storage, KV BINDINGS & JS WORKER features.**
+- **The website is the cloud software build using Cloudflare's awesome Cloud software features**
 ** Open the link → *Add to Home Screen* → done. **No APK. No app store.**
 - **Built for ADHD brains. Works for every brain.**
 
