@@ -8,10 +8,11 @@
 
 ## The 30-second version
 
-- **The grid is the navigation.** Every app, tool, website and page is a square.
+- **The grid is the navigation.** Every app, tool, cloudflare website and every page is a square.
 - **You never search.** You never open a menu. You look, you tap.
 - **Big words. Big icons. Different colour for every idea.**
-- **The website is the app.** Open the link → *Add to Home Screen* → done. **No APK. No app store.**
+- **The website is the cloud software build using D1 Databases, R2 Storage and KV Bindings - Mixed in with js workers.
+** Open the link → *Add to Home Screen* → done. **No APK. No app store.**
 - **Built for ADHD brains. Works for every brain.**
 
 This is how [tdilabs.net](https://tdilabs.net/) works. This README shows you how to do it too. **Free to copy.**
